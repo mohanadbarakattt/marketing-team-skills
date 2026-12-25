@@ -1,0 +1,22 @@
+{
+  "name": "marketing-team",
+  "version": "1.0.0",
+  "description": "A researcher, a writer and an editor inside your AI. They plan and make a campaign from facts, not slogans.",
+  "author": {
+    "name": "Mohanad Barakat"
+  },
+  "homepage": "https://mbai-group.com/open-source",
+  "repository": "https://github.com/mohanadbarakattt/marketing-team-skills",
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "content-marketing",
+    "copywriting",
+    "social-media",
+    "campaign",
+    "claude-skills",
+    "claude-code",
+    "ai-agents",
+    "agent-skills"
+  ]
+}

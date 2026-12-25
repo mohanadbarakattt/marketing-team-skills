@@ -1,0 +1,14 @@
+{
+  "name": "marketing-team-skills",
+  "owner": {
+    "name": "Mohanad Barakat"
+  },
+  "description": "A researcher, a writer and an editor inside your AI. They plan and make a campaign from facts, not slogans.",
+  "plugins": [
+    {
+      "name": "marketing-team",
+      "source": "./",
+      "description": "A researcher, a writer and an editor inside your AI. They plan and make a campaign from facts, not slogans."
+    }
+  ]
+}
